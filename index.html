@@ -36,7 +36,7 @@
       </div>
       <nav aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="project.html">Project</a>
+        <!--<a href="project.html">Project</a> ** Hides Project placeholder link ** -->
         <a href="https://github.com/ivilaya" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/isabelleilaya/" rel="noopener">LinkedIn</a>
       </nav>
@@ -62,9 +62,10 @@
       <h2 id="about-heading">About me</h2>
 
       <!-- EDIT: one or two sentences of context for a non-technical reader -->
-      <p>I make data visualisations about public policy. Add one sentence about the questions you ask and why a policymaker should care.</p>
-      <p>Say who you are, what you are studying, and what kind of policy questions interest you.</p>
-      <p>You might add what tools you use, or what you hope to work on next.</p>
+
+      <p>I'm an MPA Data Science for Public Policy student at LSE with eight years in modelling and analytics, and I make data visualisations that help policymakers see who is affected by a decision and what the evidence says.</p>
+      <p>I'm most interested in environmental policy, education, health and energy systems. </p>
+      <p>I work mainly in Python, with experience in SQL, Databricks, Azure, and Power BI.</p>
 
       <div class="find-me">
         <span>Find me on</span>
@@ -85,14 +86,14 @@
         <li class="plot-card featured">
           <div class="plate">
             <!-- EDIT: src = your image, e.g. images/rent-burden-map.png; alt = describe the plot for someone who cannot see it -->
-            <img src="images/placeholder.svg" width="1200" height="700"
-                 alt="Placeholder plot. Replace this with a description of the chart type, the axes, and the main pattern.">
+            <img src="images/employment_dotplot.png" width="1200" height="700"
+            alt="Dot plot of employment rate by education level for four population groups in South Africa, 2017. Employment rises from about 10 to 25 percent at primary level to about 70 to 78 percent at bachelor's level or above for all groups, and the spread between groups is widest at lower secondary."
           </div>
-          <h3><a href="project.html">Write the main finding of your favourite plot in one sentence.</a></h3>
-          <p>A brief description: what question you asked and what the plot shows.</p>
-          <p class="meta">Data: name your source &middot; Made with: R and ggplot2</p>
+          <h3>Employment rises sharply with education for every population group in South Africa, and the gaps between groups narrow at higher levels.</h3>
+          <p>Examined how much education matters for finding work across South Africa's four main population groups using data from the PALMS (Post-Apartheid Labour Market Series), 2017 sample. Employment rates climb from roughly 10–25% for people with primary schooling to around 70–80% for those with a bachelor's degree or above, and the gap between groups is widest at lower secondary. This shows an association, not a cause, but it suggests that helping people finish secondary and tertiary education could narrow labour-market inequality.</p>
+          <p class="meta">Data: <a href="https://brill.com/view/journals/rdj/5/1/article-p39_39.xml?language=en">PALMS (Post-Apartheid Labour Market Series)</a>, 2017 sample &middot; Made with: Python and plotnine</p>
         </li>
-
+        <!--Sub plots saved for later
         <li class="plot-card">
           <div class="plate">
             <img src="images/placeholder.svg" width="1200" height="700" loading="lazy"
@@ -112,6 +113,7 @@
           <p>One or two sentences describing this plot.</p>
           <p class="meta">Data: name your source</p>
         </li>
+        -->
 
       </ul>
     </section>
@@ -121,7 +123,7 @@
   <footer class="site-footer">
     <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="project.html">Project</a></li>
+      <!-- <li><a href="project.html">Project</a></li> ** Hides Project placeholder link ** -->
       <li><a href="https://github.com/ivilaya" rel="noopener">GitHub</a></li>
       <li><a href="https://www.linkedin.com/in/isabelleilaya/" rel="noopener">LinkedIn</a></li>
     </ul>

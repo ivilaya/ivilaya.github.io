@@ -1,7 +1,7 @@
 /* ===== Theme colours (change these to restyle the whole site) ===== */
 :root {
-  --bg: #f1f3f5;
-  --surface: #f1f3f5;
+  --bg: #dcdcdc;
+  --surface: #d9d9d9;
   --ink: #1d1f21;
   --muted: #5d6469;
   --line: #dfe3e2;
